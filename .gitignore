@@ -1,0 +1,8 @@
+# Whitelist: only the core model code and supplementary material are public.
+*
+!.gitignore
+!README.md
+!supplementary.pdf
+!trqn/
+!trqn/*.py
+trqn/__pycache__/
